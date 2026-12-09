@@ -3,4 +3,5 @@ Script em Shell que automatiza a instalação de ferramentas de OSINT (Open Sour
 
 
 *===========================*
+<b>
 *EM DESENVOLVIMENTO*
