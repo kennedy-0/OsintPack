@@ -30,11 +30,7 @@ bash Install.sh
 
 Escolha o seu sistema no menu:
 
-```
-[1] Debian
-[2] Arch
-[3] Termux
-```
+![Menu do OsintPack para escolher entre Debian, Arch e Termux](img/menu.png)
 
 Ao terminar, feche e abra o terminal para atualizar o PATH.
 
