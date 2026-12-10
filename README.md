@@ -2,8 +2,6 @@
 
 Script em Shell que automatiza a instalação de ferramentas de OSINT (*Open Source Intelligence*) no Debian, no Arch Linux e no Termux.
 
-> 🚧 **Em desenvolvimento**
-
 ## Ferramentas instaladas
 
 | Projeto | O que faz | Busca por | Comando | Repositório |
